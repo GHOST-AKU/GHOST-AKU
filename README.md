@@ -2,6 +2,8 @@
   <img src="./assets/ghost-aku-sign.svg" alt="GHOST_AKU animated pixel sign" width="100%" />
 </p>
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 <details>
 <summary>More / 展开原有内容</summary>
 
